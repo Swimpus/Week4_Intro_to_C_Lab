@@ -13,7 +13,7 @@
     printf("*p = %d\n", *p); /* 6predict: _____ */
     p = &b;
     printf("\nAfter p = &b:\n");
-    rintf("*p = %d\n", *p); /* 7predict: _____ */
+    printf("*p = %d\n", *p); /* 7predict: _____ */
     printf("a = %d\n", a); /* 8predict: _____ */
     *p = *p + 5;
     printf("\nAfter *p = *p + 5:\n");
@@ -32,3 +32,15 @@
 // 7. 20  (p now points to b's address and looks inside b's home)
 // 8. 99 (a is still the same)
 // 9. 25 (*p = *p +5 == 20+5= 25)
+
+
+// Questions
+// 1. After changing p=&b you change to where the pointer is pointing.
+// 123 Simpleton Street (a's address) ==> 781 Madley Grave (b's address)
+// Doing *p now does not change the value of a now, since it does not hold a's address anymore.
+
+// 2. p = &b changes the address that p points to.
+// *p goes the address being pointed and changes the value.
+
+// 3. If you print *p before giving it an address.
+// It would give you an error.
